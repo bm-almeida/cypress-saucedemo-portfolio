@@ -1,0 +1,26 @@
+class InventoryPage {
+
+    getItems() {
+        return cy.get('.inventory_item')
+    }
+
+    getCartBadge() {
+        return cy.get('.shopping_cart_badge')
+    }      
+
+    goToCart() {
+        cy.get('.shopping_cart_link').click()
+    }
+
+    addToCart(itemName) {
+        cy.contains('.inventory_item', itemName).find('button').click()
+    }
+
+    sortBy(value) {
+        cy.get('[data-test="product-sort-container"]').select(value)
+
+    
+    }
+}
+
+export default new InventoryPage;

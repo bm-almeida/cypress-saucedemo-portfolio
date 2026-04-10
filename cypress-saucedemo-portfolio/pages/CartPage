@@ -1,0 +1,14 @@
+class CartPage {
+    getCartItems() {
+        return cy.get('.cart_item');
+    }
+
+    removeItem(itemName) {
+        cy.contains('.cart_item', itemName).find('button').click()
+    }
+
+    goToCheckout() {
+        cy.get('[data-test="checkout"]').click()
+    }
+}
+export default new CartPage;
