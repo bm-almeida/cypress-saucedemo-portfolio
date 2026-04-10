@@ -16,4 +16,4 @@ npx cypress open
 ## Built with
 - Cypress
 - JavaScript
-- Page Object Model
+- Page Object Model 
